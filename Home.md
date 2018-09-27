@@ -1,6 +1,6 @@
 ## Getting Started
 
-* [总体计划r](https://github.com/zle1992/study-plan/wiki/%E6%80%BB%E4%BD%93%E8%AE%A1%E5%88%92)
+* [总体计划](https://github.com/zle1992/study-plan/wiki/%E6%80%BB%E4%BD%93%E8%AE%A1%E5%88%92)
     * [Install Kingfisher]()
     * [Cheat Sheet]()
 
