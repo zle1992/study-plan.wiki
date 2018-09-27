@@ -1,9 +1,9 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](https://github.com/zle1992/study-plan/wiki)
+* [总体计划r](https://github.com/zle1992/study-plan/wiki/%E6%80%BB%E4%BD%93%E8%AE%A1%E5%88%92)
+    * [Install Kingfisher]()
+    * [Cheat Sheet]()
+
 
 ## 周记
 
