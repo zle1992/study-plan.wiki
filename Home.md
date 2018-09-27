@@ -1,7 +1,7 @@
 ## Getting Started
 
 * [总体计划](https://github.com/zle1992/study-plan/wiki/%E6%80%BB%E4%BD%93%E8%AE%A1%E5%88%92)
-    * [Install Kingfisher]()
+    * [周记模版](https://github.com/zle1992/study-plan/wiki/%E5%91%A8%E8%AE%B0%E6%A8%A1%E7%89%88)
     * [Cheat Sheet]()
 
 
